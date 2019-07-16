@@ -1,1 +1,1 @@
-Welcome to the GourmetTool wiki!
+Welcome to the Luck Recorder wiki!
