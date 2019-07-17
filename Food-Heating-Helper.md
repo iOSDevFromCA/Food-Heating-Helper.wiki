@@ -1,5 +1,5 @@
-Luck Recorder is an event recording software that records everything that happens when you are lucky and bad. With your records, the software can analyze from each record the only thing that is most likely to cause the event. reason. The software can analyze the reasons for your luck or misfortune over time.
+The wrong heating method will destroy the taste of the food itself. To ensure a better taste, you can use the recommended time on this app as a reference. At the same time, setting reminders can prevent you from forgetting that you are heating food.
 
-The results analyzed by the software, you can add them to the reminder to tell you what you need to do or not to make your luck better. You can also share them with your friends and share your happiness or sadness.
+Food Heating Helper has built-in foods that are common in microwave ovens, so you can easily check their heating time.You can also add food heating time yourself in this app.
 
 This application was developed independently by Kevin Colby
