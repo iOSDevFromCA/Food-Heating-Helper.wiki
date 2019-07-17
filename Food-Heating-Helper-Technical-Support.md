@@ -1,3 +1,3 @@
-This application was independently produced by Frank R Moser
+This application was independently produced by Kevin R Colby
 
-If you have questions or suggestions, please contact me via FrankMiOS@claimab.com
+If you have questions or suggestions, please contact me via KevinRColby@claimab.com
