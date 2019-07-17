@@ -2,4 +2,4 @@ Luck Recorder is an event recording software that records everything that happen
 
 The results analyzed by the software, you can add them to the reminder to tell you what you need to do or not to make your luck better. You can also share them with your friends and share your happiness or sadness.
 
-This application was developed independently by Frank J Moser
+This application was developed independently by Kevin Colby
